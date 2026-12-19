@@ -1,0 +1,9 @@
+build/
+out/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.o
+*.exe
+ps2-bios-screensaver
